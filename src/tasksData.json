@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "text": "Learn React basics",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "text": "Build my first project",
+    "completed": true
+  }
+]
